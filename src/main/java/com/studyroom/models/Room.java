@@ -6,6 +6,9 @@ public class Room {
     private String roomNumber;
     private int capacity;
 
+    public Room() {
+    }
+
     public Room(String building, String roomNumber, int capacity) {
         this.building = building;
         this.roomNumber = roomNumber;
@@ -22,5 +25,9 @@ public class Room {
 
     public String getRoomNumber() {
         return roomNumber;
+    }
+
+    public int getCapacity() {
+        return capacity;
     }
 }
