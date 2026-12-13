@@ -1,0 +1,23 @@
+[
+    {
+        "firstName": "Noa",
+        "lastName": "Student",
+        "id": "100000001",
+        "email": "student@example.com",
+        "role": "STUDENT"
+    },
+    {
+        "firstName": "David",
+        "lastName": "Student",
+        "id": "100000002",
+        "email": "student2@example.com",
+        "role": "STUDENT"
+    },
+    {
+        "firstName": "Dana",
+        "lastName": "Admin",
+        "id": "100000003",
+        "email": "admin@example.com",
+        "role": "ADMIN"
+    }
+]
