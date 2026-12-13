@@ -61,4 +61,17 @@ public class Reservation {
     public boolean isActive() {
         return !cancelled;
     }
+
+    public void cancel() {
+        this.cancelled = true;
+    }
+
+    public boolean overlaps(String roomId, LocalDate date,
+                            LocalTime start, LocalTime end) {
+        return isActive()
+            && this.roomId.equals(roomId)
+            && this.date.equals(date)
+            && this.startTime.isBefore(end)
+            && this.endTime.isAfter(start);
+    }
 }
