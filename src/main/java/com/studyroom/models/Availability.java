@@ -26,4 +26,7 @@ public class Availability {
         && !start.isBefore(startTime)
         && !end.isAfter(endTime);
 }
+    public Room getRoom() {
+    return room;
+    }
 }

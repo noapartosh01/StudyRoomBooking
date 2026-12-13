@@ -15,4 +15,12 @@ public class Room {
     public boolean hasEnoughCapacity(int participants) {
         return capacity >= participants;
     }
+
+    public String getBuilding() {
+        return building;
+    }
+
+    public String getRoomNumber() {
+        return roomNumber;
+    }
 }
